@@ -1,5 +1,5 @@
 # Maria Eduarda
 
-**Estudante na area Ciência da Computação**
+**Estudante de Ciência da Computação**
 
-Olá meu nome é Maria Eduarda Costa Campos e tenho 19 anos.
+Olá meu nome é Maria Eduarda Costa Campos e tenho 20 anos.

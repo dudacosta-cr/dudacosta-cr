@@ -2,4 +2,4 @@
 
 **Estudante de Ciência da Computação**
 
-Olá meu nome é Maria Eduarda Costa Campos e tenho 20 anos.
+Olá me chamo é Maria Eduarda Costa Campos e tenho 20 anos.
